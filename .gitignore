@@ -1,0 +1,56 @@
+# Build artifacts
+.build/
+*.build/
+build/
+DerivedData/
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.xcuserstate
+*.xcscheme
+xcuserdata/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# App bundles (we'll include the final release separately)
+*.app/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Sensitive data
+secrets.txt
+config.local.json
+
+# Icon generation temp files
+*.iconset/
+
+# Backup files
+*~
+*.swp
+*.swo
+
+# Coverage reports
+*.coverage
+*.lcov
